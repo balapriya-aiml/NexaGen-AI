@@ -1,0 +1,6 @@
+{
+  "name": "NexaGen AI",
+  "description": "Intelligent Generative AI assistant featuring Gemini streaming chat, Prompt Engineering Lab, Retrieval-Augmented Generation (RAG), Function Calling, Autonomous AI Agents, and Workflow Automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

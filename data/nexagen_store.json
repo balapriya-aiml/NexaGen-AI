@@ -1,0 +1,146 @@
+{
+  "conversations": [
+    {
+      "id": "demo_conv_welcome",
+      "title": "Sample: Transformer Attention Basics",
+      "mode": "research",
+      "isDemo": true,
+      "createdAt": "2026-12-24T09:48:26.337Z",
+      "updatedAt": "2026-12-24T09:48:26.337Z",
+      "messages": [
+        {
+          "id": "demo_msg_1",
+          "role": "user",
+          "content": "Give a concise overview of why self-attention replaced recurrent layers in modern LLMs.",
+          "timestamp": "2026-12-24T09:48:26.337Z"
+        },
+        {
+          "id": "demo_msg_2",
+          "role": "assistant",
+          "model": "Sample Demonstration",
+          "timestamp": "2026-12-24T09:48:26.337Z",
+          "content": "**Self-attention** replaced RNN/LSTM layers primarily for three architectural advantages:\n\n1. **Parallel Computation**: All tokens in a sequence are processed simultaneously rather than sequentially step-by-step.\n2. **Direct Long-Range Dependencies**: Any two tokens connect in constant O(1) path length via Query-Key dot products.\n3. **Scalable Gradient Flow**: Residual connections plus layer normalization stabilize backpropagation across dozens of layers.\n\n*Note: This is a clearly labeled sample conversation. Start a new chat to generate live Google Gemini responses.*"
+        }
+      ]
+    }
+  ],
+  "documents": [],
+  "chunks": [],
+  "ragQueries": [],
+  "toolLogs": [],
+  "agentRuns": [
+    {
+      "id": "demo_agent_run_1",
+      "agentType": "research",
+      "objective": "Sample Demo: Compare RAG chunking strategies (fixed-size vs semantic vs hierarchical)",
+      "status": "completed",
+      "isDemo": true,
+      "startedAt": "2026-12-24T17:48:26.337Z",
+      "completedAt": "2026-12-24T17:48:26.337Z",
+      "sources": [],
+      "steps": [
+        {
+          "id": "demo_step_1",
+          "stage": "understand",
+          "title": "Understand objective",
+          "detail": "Identified comparative evaluation criteria: recall, context continuity, index cost, and citation accuracy.",
+          "status": "completed",
+          "timestamp": "2026-12-24T17:48:26.337Z"
+        },
+        {
+          "id": "demo_step_2",
+          "stage": "respond",
+          "title": "Synthesize structured sample report",
+          "detail": "Prepared demonstration comparison table. Run any agent above for live Gemini + tool execution.",
+          "status": "completed",
+          "timestamp": "2026-12-24T17:48:26.337Z"
+        }
+      ],
+      "finalReport": "### Sample Demonstration Output\n\n| Strategy | Recall | Boundary Integrity | Best Use Case |\n| --- | --- | --- | --- |\n| Fixed-size with overlap | Medium | Low–Medium | Fast prototyping on uniform logs |\n| Recursive paragraph/heading | High | High | Technical manuals, papers, reports |\n| Hierarchical parent-child | Very High | Very High | Long multi-chapter PDFs |\n\n*This is a pre-seeded sample record for preview purposes. Launch a live Research, Study, or Coding agent to execute real Gemini tool loops.*"
+    }
+  ],
+  "workflows": [
+    {
+      "id": "demo_wf_1",
+      "title": "Sample Demo: Literature Review Pipeline",
+      "request": "Outline a 7-step automated workflow for synthesizing uploaded technical PDFs.",
+      "status": "completed",
+      "isDemo": true,
+      "startedAt": "2026-12-24T21:48:26.337Z",
+      "completedAt": "2026-12-24T21:48:26.337Z",
+      "toolCalls": [],
+      "retrievedSources": [],
+      "summary": "Sample demonstration pipeline showing all seven NexaGen AI execution stages. Click 'Run Sample Workflow' or enter a custom request to execute a live Gemini workflow.",
+      "steps": [
+        {
+          "id": "dwf_1",
+          "key": "request",
+          "label": "User Request",
+          "status": "completed",
+          "detail": "Captured workflow objective."
+        },
+        {
+          "id": "dwf_2",
+          "key": "understand",
+          "label": "Understand Objective",
+          "status": "completed",
+          "detail": "Decomposed into sub-goals."
+        },
+        {
+          "id": "dwf_3",
+          "key": "retrieve",
+          "label": "Retrieve Information",
+          "status": "completed",
+          "detail": "Checked vector index for relevant context."
+        },
+        {
+          "id": "dwf_4",
+          "key": "select",
+          "label": "Select Tools",
+          "status": "completed",
+          "detail": "Matched tools to sub-tasks."
+        },
+        {
+          "id": "dwf_5",
+          "key": "execute",
+          "label": "Execute Tools",
+          "status": "completed",
+          "detail": "Ran validated tool calls."
+        },
+        {
+          "id": "dwf_6",
+          "key": "process",
+          "label": "Process Results",
+          "status": "completed",
+          "detail": "Merged context and tool outputs."
+        },
+        {
+          "id": "dwf_7",
+          "key": "respond",
+          "label": "Generate Final Answer",
+          "status": "completed",
+          "detail": "Produced structured markdown summary."
+        }
+      ]
+    }
+  ],
+  "submission": {
+    "githubUrl": "",
+    "liveUrl": "",
+    "demoVideoUrl": "",
+    "summary": "NexaGen AI is a full-stack Generative AI productivity and research platform built with React, TypeScript, Tailwind CSS, Node.js/Express, and Google Gemini. It demonstrates live LLM streaming chat with conversation memory, prompt engineering comparison, end-to-end Retrieval-Augmented Generation (PDF/TXT/DOCX extraction, chunking, gemini-embedding-2 vectors, cosine similarity search, grounded citations), autonomous multi-step AI agents, Gemini function calling with validated server tools, and visual workflow automation.",
+    "checklist": {
+      "overview": true,
+      "architecture": true,
+      "llmIntegration": true,
+      "promptLab": true,
+      "ragPipeline": true,
+      "toolCalling": true,
+      "aiAgents": true,
+      "workflows": true,
+      "readmeReady": true,
+      "testingComplete": false
+    },
+    "updatedAt": "2026-12-25T11:48:26.337Z"
+  }
+}
